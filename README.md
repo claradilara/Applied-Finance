@@ -1,4 +1,4 @@
-# Applied Finance – Lab Assignments
+# Applied Finance 
 
 This repository contains laboratory homework assignments completed as part of
 an **Applied Finance** course.  
